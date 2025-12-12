@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aetheria: Crónicas del Nexo (v2.0)</title>
+    <link rel="manifest" href="Manifest.json">
+    <link rel="stylesheet" href="Main.css">
+    <link rel="stylesheet" href="Animations.css">
+    <link rel="stylesheet" href="Inventory.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div id="start-screen" class="screen active">
+            <h1>AETHERIA: NEXO</h1>
+            <p>Elige tu destino para comenzar la aventura.</p>
+            <div id="class-selector">
+                <button data-class="pyromancer" class="class-btn">🔥 Pirómano</button>
+                <button data-class="elf" class="class-btn">🏹 Elfo</button>
+                <button data-class="siren" class="class-btn">🧜 Sirena</button>
+                <button data-class="spirit" class="class-btn">👻 Espíritu</button>
+            </div>
+            <p id="class-desc"></p>
+            <button id="start-game-btn" disabled>Iniciar Crónica</button>
+        </div>
+
+        <div id="battle-screen" class="screen">
+            <header>
+                <div id="player-stats">
+                    <span id="player-name-display"></span> | Nv.<span id="level-display"></span>
+                    <span id="player-class-icon"></span>
+                </div>
+                <div id="xp-bar-container"><div id="xp-bar-fill"></div></div>
+            </header>
+
+            <div class="arena">
+                <div class="entity player">
+                    <div class="model" id="player-model"></div>
+                    <div class="hp-bar-container"><div class="hp-bar-fill" id="player-hp-bar"></div></div>
+                    <p class="hp-text"><span id="player-hp"></span>/<span id="player-max-hp"></span> HP</p>
+                    <div id="equipment-display"></div>
+                </div>
+
+                <div class="entity enemy">
+                    <div class="model" id="enemy-model"></div>
+                    <h3 id="enemy-name"></h3>
+                    <div class="hp-bar-container"><div class="hp-bar-fill" id="enemy-hp-bar"></div></div>
+                    <p class="hp-text"><span id="enemy-hp"></span> HP</p>
+                    <div id="enemy-element"></div>
+                </div>
+            </div>
+
+            <div class="log-panel" id="game-log"></div>
+
+            <div class="controls" id="controls">
+                </div>
+        </div>
+
+        </div>
+
+    <script type="module" src="Game.js"></script>
+    <script>
+        // Registrar Service Worker para PWA
+        if ('ServiceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('ServiceWorker.js');
+            });
+        }
+    </script>
+</body>
+</html>

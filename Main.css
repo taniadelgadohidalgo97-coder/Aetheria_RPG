@@ -1,0 +1,48 @@
+/* styles/main.css - Tema principal y layout */
+:root {
+  --bg-color: #1a1a2e;
+  --panel-color: #16213e;
+  --accent-color: #e94560;
+  --text-color: #ecf0f1;
+  --level-color: #feca57; 
+  --heal-color: #38ef7d;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.game-container {
+  background-color: var(--panel-color);
+  width: 90%;
+  max-width: 1000px;
+  min-height: 650px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.7);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Manejo de pantallas (Start, Battle, Inventory) */
+.screen {
+    display: none;
+    flex-grow: 1;
+}
+
+.screen.active {
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,10 @@
+{
+  "startHp": 150,
+  "startDamage": 10,
+  "xpToLevelUp": 100,
+  "healAmount": 40,
+  "pwaEnabled": true,
+  "critBaseChance": 0.05,
+  "levelUpHpBonus": 25,
+  "levelUpDmgBonus": 5
+}

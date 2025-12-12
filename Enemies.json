@@ -1,0 +1,57 @@
+[
+  {
+    "id": "slime_musgo",
+    "name": "Slime de Musgo",
+    "element": "tierra",
+    "hpBase": 60,
+    "dmgBase": 8,
+    "xpDrop": 10,
+    "attackName": "Ataque Pegajoso",
+    "lootChance": 0.3,
+    "modelIcon": "🦠"
+  },
+  {
+    "id": "espiritu_llama",
+    "name": "Espíritu de Llama",
+    "element": "fuego",
+    "hpBase": 80,
+    "dmgBase": 12,
+    "xpDrop": 20,
+    "attackName": "Explosión Cauterizadora",
+    "lootChance": 0.4,
+    "modelIcon": "🔥"
+  },
+  {
+    "id": "sirena_letal",
+    "name": "Sirena Letal",
+    "element": "agua",
+    "hpBase": 100,
+    "dmgBase": 15,
+    "xpDrop": 30,
+    "attackName": "Canto Hipnótico",
+    "lootChance": 0.5,
+    "modelIcon": "🧜‍♀️"
+  },
+  {
+    "id": "grifo_tormenta",
+    "name": "Grifo de la Tormenta",
+    "element": "viento",
+    "hpBase": 150,
+    "dmgBase": 20,
+    "xpDrop": 50,
+    "attackName": "Ráfaga Ciclónica",
+    "lootChance": 0.6,
+    "modelIcon": "🦅"
+  },
+  {
+    "id": "titan_nexus",
+    "name": "Titán del Nexo",
+    "element": "tierra",
+    "hpBase": 300,
+    "dmgBase": 35,
+    "xpDrop": 500,
+    "attackName": "Golpe Tectónico",
+    "lootChance": 0.9,
+    "modelIcon": "🗿"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "fuego": { 
+    "weakness": "agua", 
+    "strength": "viento", 
+    "icon": "🔥",
+    "modelIcon": "🌋"
+  },
+  "agua": { 
+    "weakness": "viento", 
+    "strength": "fuego", 
+    "icon": "💧",
+    "modelIcon": "🌊"
+  },
+  "viento": { 
+    "weakness": "tierra", 
+    "strength": "agua", 
+    "icon": "🌪️",
+    "modelIcon": "🌬️"
+  },
+  "tierra": { 
+    "weakness": "fuego", 
+    "strength": "tierra", 
+    "icon": "🌿",
+    "modelIcon": "🏔️"
+  }
+}

@@ -1,0 +1,38 @@
+/* --- ANIMACIONES DE COMBATE --- */
+
+/* Animación genérica de "recibir golpe" */
+.hit-anim {
+    animation: shake 0.4s;
+}
+
+@keyframes shake {
+    0% { transform: translate(0); }
+    25% { transform: translate(-5px, -5px) rotate(-1deg); filter: brightness(1.5); }
+    50% { transform: translate(5px, 5px) rotate(1deg); }
+    75% { transform: translate(-3px, 3px) rotate(-0.5deg); }
+    100% { transform: translate(0); filter: brightness(1); }
+}
+
+/* Animaciones de Ataque (Se aplican al jugador/enemigo durante el ataque) */
+
+.attack-anim-fuego {
+    animation: fire-blast 0.6s forwards;
+}
+
+@keyframes fire-blast {
+    0% { transform: translateX(0) scale(1); opacity: 1; filter: drop-shadow(0 0 5px orange); }
+    50% { transform: translateX(100%) scale(1.5); opacity: 0.8; } /* Hacia el enemigo */
+    100% { transform: translateX(0) scale(1); opacity: 1; }
+}
+
+.attack-anim-agua {
+    animation: water-wave 0.8s ease-out;
+}
+
+@keyframes water-wave {
+    0% { transform: scaleY(1); }
+    50% { transform: scaleY(1.2); filter: hue-rotate(180deg); }
+    100% { transform: scaleY(1); }
+}
+
+/* Y así sucesivamente para Viento y Tierra, y otras clases */

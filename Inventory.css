@@ -1,0 +1,41 @@
+/* styles/inventory.css - Estilos para el sistema de inventario y equipamiento */
+
+#equipment-display {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 5px;
+}
+
+.equipped-slot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px dashed #333;
+    font-size: 0.9em;
+}
+
+.item-name {
+    font-weight: bold;
+    color: var(--level-color);
+}
+
+#inventory-container {
+    padding: 15px;
+    border-top: 1px solid var(--accent-color);
+    margin-top: 20px;
+}
+
+.inventory-item {
+    background-color: #333;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.inventory-item:hover {
+    background-color: #555;
+}

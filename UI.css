@@ -1,0 +1,55 @@
+/* styles/ui.css - Estilos específicos de la Interfaz de Usuario */
+
+.arena {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-grow: 1;
+  gap: 20px;
+}
+
+.entity {
+  text-align: center;
+  width: 40%;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.model {
+  font-size: 80px;
+  transition: transform 0.2s;
+}
+
+.hp-bar-container, .xp-bar-container {
+  background-color: #333;
+  height: 25px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 10px 0;
+  border: 2px solid var(--text-color);
+}
+
+.hp-bar-fill {
+  background-color: var(--accent-color);
+  height: 100%;
+  width: 100%;
+  transition: width 0.5s ease-out;
+}
+
+#xp-bar-fill {
+    background-color: var(--level-color);
+    height: 100%;
+    width: 0%;
+    transition: width 0.8s ease-out;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding-top: 20px;
+}
+
+.log-dmg { color: var(--accent-color); }
+.log-heal { color: var(--heal-color); }
+.log-sys { color: var(--level-color); }
